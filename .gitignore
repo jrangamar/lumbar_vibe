@@ -1,0 +1,29 @@
+cat > .gitignore <<'EOF'
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Kaggle / raw medical imaging data
+*.dcm
+*.dicom
+train_images/
+rsna-2024-lumbar-spine-degenerative-classification/
+
+# Personal/private medical files
+personal_scan/
+personal_scans/
+personal_mri/
+private/
+
+# Large model checkpoints by default
+*.pt
+*.ckpt
+
+# Keep this specific smoke-test weight
+!model_weights/tiny_lumbar_cnn_smoke_test.pth
+EOF

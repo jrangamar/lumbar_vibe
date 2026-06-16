@@ -1,0 +1,1976 @@
+study_id,num_series,series_descriptions,Axial T2,Sagittal T1,Sagittal T2/STIR,has_all_core_sequences
+4003253,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4646740,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+7143189,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+8785691,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+10728036,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+11340341,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+11943292,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+13317052,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+22191399,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+26342422,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+29931867,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+33736057,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+38281420,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+40745534,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+41477684,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+44060036,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+46494080,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+52397721,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+52695609,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+53418228,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+58813022,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+59576878,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+60612428,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+63725508,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+64092030,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+69086098,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+70878995,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+71973234,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+73783367,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+74294498,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+74782131,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+75336136,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+76438935,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+82066307,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+85480902,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+86250890,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+87937369,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+88465004,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+89637298,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+90711686,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+92407737,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+92565488,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+96439573,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+97086905,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+97634230,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+100206310,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+105895264,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+106310815,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+107698245,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+107935613,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+108348787,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+109454808,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+109677683,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+110271740,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+111701877,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+112166434,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+113121178,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+113758629,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+114899184,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+115990621,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+117720278,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+123154253,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+128125626,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+135073898,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+140799588,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+142991438,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+144244752,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+145324113,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+150368852,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+153831832,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+155064828,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+158640056,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+159099003,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+159721286,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+165018059,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+166255118,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+168470924,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+168833126,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+169651375,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+176605889,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+177339056,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+178041181,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+178651310,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+180341550,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+181779472,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+182843007,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+183230492,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+185510290,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+189160688,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+189207389,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+189360935,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+191717032,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+198104941,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+200354973,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+200852737,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+206642334,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+208289456,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+209512460,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+211314658,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+211713723,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+213335325,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+215111925,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+215149692,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+215788128,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+218109857,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+220887739,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+222523001,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+224965813,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+227532076,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+228290246,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+231335311,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+233281390,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+233373921,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+241354569,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+245660566,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+247968996,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+253661040,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+256201877,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+258027917,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+259346069,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+262749243,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+264945797,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+265570475,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+267842058,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+267989673,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+269259654,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+270031150,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+271796630,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+273701476,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+276432797,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+282036903,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+283265383,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+286903519,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+287921610,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+289846404,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+293713262,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+296083289,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+296284854,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+296314829,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+305101752,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+305152236,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+305320071,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+305402206,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+308645397,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+309197706,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+309209456,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+311205484,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+314041963,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+316662180,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+322285839,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+324739602,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+325485990,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+326589617,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+329807127,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+330764538,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+330993169,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+331605392,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+331970469,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+332284668,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+335455502,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+336305686,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+339664659,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+341051344,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+341058399,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+344269999,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+344297746,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+347228139,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+349723373,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+358286753,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+364930790,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+366818079,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+368044905,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+368848859,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+372642770,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+375720624,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+375877945,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+376048062,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+376657226,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+376723024,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+377474930,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+377653138,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+379677390,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+385414562,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+387445557,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+389494496,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+390498354,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+391103067,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+395898502,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+396152094,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+396842952,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+404602713,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+408455883,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+409514453,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+413910863,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+414452265,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+416503281,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+416521027,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+424882323,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+425970461,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+427598893,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+428900736,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+434221231,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+434249980,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+434488359,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+435244060,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+435973854,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+436916913,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+442325762,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+442693546,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+443364658,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+448315026,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+449609770,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+450154999,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+450306455,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+454297464,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+455813081,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+458625588,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+462494704,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+473465726,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+476210376,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+476931212,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+478913051,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+480042730,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+480338765,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+481259017,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+481397395,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+482624307,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+489097547,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+490052995,4,"['Axial T2', 'Sagittal T1', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+491250714,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+492697281,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+493511651,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+497870715,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+498998339,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+504362668,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+508689205,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+511308298,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+511857239,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+512574384,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+513538670,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+520900899,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+523411282,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+524715563,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+525034566,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+526295265,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+527598501,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+527878108,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+532070032,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+532925408,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+536769497,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+542539438,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+545140827,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+560780529,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+566404205,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+566498560,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+568440982,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+570403175,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+577198708,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+581655354,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+582364168,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+591481876,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+594735110,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+596819592,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+597329259,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+597752094,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+603095830,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+607343607,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+607371793,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+607436629,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+610806768,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+613162088,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+618246392,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+619016806,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+619178879,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+620889369,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+623720801,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+624472591,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+624497208,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+624881903,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+625376596,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+626906174,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+627674897,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+634296400,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+636068271,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+638168241,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+638284307,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+640323917,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+641070736,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+642715533,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+647348777,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+647382626,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+647971523,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+652321402,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+652905669,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+660253947,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+663849037,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+664153360,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+664752325,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+665627263,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+673855318,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+674762852,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+676719753,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+677152014,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+677672203,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+677879566,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+679759364,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+680021009,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+683183578,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+684747623,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+684790345,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+690849662,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+691886557,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+691922299,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+692840069,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+693432872,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+694456618,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+694787671,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+696494906,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+701848105,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+704573554,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+706497544,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+707927308,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+711877989,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+712073652,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+714529524,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+716549652,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+716992646,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+719139061,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+719421409,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+722563469,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+723551942,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+732899790,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+734370379,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+747750685,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+748146452,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+753813901,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+755530699,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+756692789,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+757619082,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+764432065,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+764520264,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+765167979,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+765688458,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+766494595,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+767443105,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+769420103,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+777619397,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+778765559,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+779042451,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+779162887,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+783021102,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+783154228,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+786544183,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+789748240,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+792614227,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+793200975,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+795441010,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+796391961,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+796739553,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+798120215,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+799635887,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+801319011,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+802955254,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+806480418,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+806727758,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+808294521,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+808539750,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+809072026,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+810180368,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+814199418,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+815315878,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+822961474,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+823937142,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+824003539,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+824777245,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+826926591,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+829439070,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+832603302,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+833869440,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+838134337,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+838542810,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+844086813,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+845185564,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+857629562,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+858422574,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+859100583,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+859269912,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+859570985,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+861719444,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+864298998,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+868599447,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+869574520,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+870699023,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+870897543,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+883950312,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+885579922,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+885894528,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+886537006,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+886995462,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+888069612,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+893004686,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+893250212,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+896290384,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+899435449,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+901299313,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+902012573,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+904367529,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+910809548,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+911311690,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+912108661,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+914396298,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+916362094,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+919752232,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+924259603,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+928901340,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+933559951,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+933831851,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+934012015,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+934686772,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+937772835,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+938355286,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+938749597,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+938755807,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+940227148,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+941431860,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+943718301,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+945809437,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+947021330,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+947035365,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+948477484,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+950702776,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+951328272,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+953218250,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+953639220,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+957176622,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+959290081,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+959820751,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+960417562,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+960760926,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+961169106,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+968668661,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+971027947,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+972691286,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+974862951,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+975569097,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+976356113,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+979209761,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+982484811,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+983365930,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+984887785,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+987393114,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+987719637,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+991026205,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+991428866,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+992674144,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+998688940,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1002894806,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1004726367,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1008446160,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1009445512,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1009905322,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1012375618,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1013589491,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1013791258,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1018005303,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1019430579,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1020394063,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1025265129,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1028684462,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1028909382,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1035170868,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1036203708,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1038453736,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1039182563,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1040921274,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1047914296,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1050200728,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1051198661,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1051595826,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1051657831,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1057173941,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1075351916,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1075863395,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1078357909,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1079625817,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1082591956,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1082665764,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1084486898,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1085426528,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1086363712,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1087298370,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1088270559,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1093392148,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1094670148,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1094879459,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1095894979,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1096630192,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1097875334,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1099112122,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1103373889,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1104422628,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1105006429,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1106510276,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1115481506,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1115952008,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1116588610,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1117361192,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1117492266,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1119763924,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1121141304,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1123923932,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1125605580,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1125872530,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1130460319,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1130601231,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1132297038,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1133001306,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1133158151,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1140449293,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1140848367,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1140988368,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1142910752,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1143209760,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1143931807,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1144816961,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1145017084,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1153238977,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1164861071,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1165361924,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1166421944,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1167650541,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1169119083,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1171797088,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1172644546,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1176604093,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1176954132,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1178209527,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1179643011,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1180134227,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1187463765,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1190473557,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1195223045,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1195410745,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1196781988,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1199116491,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1205664021,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1208228762,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1211350060,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1212820061,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1212932624,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1215498865,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1217004843,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1217477368,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1228406967,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1235452314,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1237708996,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1239697165,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1245057921,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1246624345,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1246626043,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1246802434,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1249090513,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1249823324,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1253598263,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1254175796,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1255232732,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1258848546,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1259922642,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1261271580,4,"['Axial T2', 'Sagittal T1', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1266610368,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1266853322,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1268470656,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1268523032,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1269542152,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1269700501,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1271033295,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1271819130,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1274086910,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1274237866,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1277947572,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1278694021,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1286671775,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1288134514,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1289563234,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1291515204,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1292979992,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1294500604,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1296715983,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1298611933,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1301627154,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1301870218,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1302048123,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1302135990,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1302724340,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1303408562,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1303767813,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1304643943,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1307819508,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1307961168,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1314603564,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1316926688,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1324569502,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1332176994,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1334624436,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1336036658,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1336127283,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1336412861,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1341339532,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1344807906,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1346363777,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1347125628,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1348555135,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1353517692,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1354411109,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1360027517,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1365152406,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1367214681,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1367470327,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1373010257,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1375057718,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1375978793,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1378385941,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1382379752,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1382905170,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1382950184,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1383495058,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1384039220,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1387631768,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1388399428,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1395246421,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1395773918,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1400326269,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1406734395,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1406775031,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1408642922,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1413351882,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1414872844,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1416584342,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1417061937,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1418464479,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1419448504,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1422523769,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1423031356,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1425509806,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1425679446,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1425886222,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1429265968,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1431195383,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1433475156,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1435972903,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1436167447,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1438760543,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1440537582,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1444565004,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1447821731,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1448430014,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1449902148,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1451886888,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1452809491,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1452830936,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1456430985,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1459284649,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1459964234,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1460690973,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1461308638,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1461368679,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1465060325,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1466255867,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1470677009,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1472262122,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1474322336,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1476025556,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1476653507,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1477252012,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1479862846,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1490244055,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1497488178,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1502243484,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1504031267,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1504634575,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1504981676,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1505795551,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1506063459,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1510451897,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1518597578,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1520513106,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1524089207,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1525013622,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1525303131,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1526636609,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1529391466,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1529405332,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1531171418,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1531615123,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1536303104,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1536658951,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1537608176,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1538136131,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1541885165,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1542748721,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1544019340,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1545079332,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1545888499,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1546104377,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1546157543,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1548005561,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1556537670,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1557070495,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1557387235,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1557820205,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1558814835,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1560475098,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1567179188,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1569657002,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1573051559,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1575827384,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1576224571,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1580580328,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1586052047,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1588228644,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1589542662,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1590903009,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1593756893,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1603170110,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1603568458,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1606523187,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1606638526,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1612489437,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1613634521,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1614488620,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1616262169,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1618233546,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1622294839,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1636129590,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1637355643,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1639920408,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1641631752,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1644309505,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1644528034,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1644861124,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1646440651,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1647658981,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1647904243,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1650340034,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1651579992,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1654089056,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1658344327,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1659894424,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1661682358,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1664215995,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1666392091,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1666601651,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1667735473,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1670552101,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1670838975,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1671291853,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1671676307,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1676303374,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1676531728,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1677607138,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1678045823,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1678430295,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1681401548,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1689123946,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1690291272,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1697944783,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1698156042,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1703116521,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1703545013,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1706437011,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1709574182,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1713964051,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1716586508,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1718295027,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1719776527,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1721321525,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1722308532,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1722539301,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1722603252,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1722993663,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1723430291,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1724850177,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1726666224,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1734639980,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1737682527,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1737997675,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1742195308,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1743493727,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1745732011,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1746166687,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1748705434,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1750070978,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1750792644,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1751480356,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1752398473,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1753007204,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1753720422,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1755159626,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1756304277,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1763343402,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1764741993,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1765492219,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1767715297,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1768692511,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1774588202,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1777645381,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1777680877,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1778251850,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1780646606,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1781596000,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1782095928,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1784445928,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1785782006,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1788181985,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1788839607,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1791596037,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1794911128,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1796029449,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1805675557,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1805845915,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1812153363,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1812655676,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1817651842,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1820866003,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1821125682,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1827151112,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1827243377,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1827626416,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1829899535,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1830859028,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1833061198,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1833077159,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1835489622,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1839242409,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1841466465,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1845195769,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1845825209,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1847995287,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1850731145,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1855454452,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1859534255,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1862230706,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1864762516,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1865199254,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1868615696,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1871675162,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1871874877,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1872256708,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1874721938,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1877684618,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1879308612,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1879317622,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1879452938,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1879696087,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1880970480,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1883368654,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1887375316,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1888632588,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1891482189,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1892507886,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1897045431,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1900598881,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1901348744,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1902377008,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1904225580,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1906088407,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1906657742,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1908143210,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1908262013,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1911482255,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1918721800,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1918947564,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1924196192,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1927301799,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1934246813,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1935490243,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1935865758,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1936447237,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1936659435,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1945212968,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1953361780,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1956588335,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1960041251,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1971328767,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1971971972,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1972129014,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1972541574,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1973833645,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1975307650,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1975596511,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1976417363,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1977702758,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1979480595,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1983333974,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1985516615,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1992037544,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1995123254,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+1998772961,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2003233877,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2004207983,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2006700205,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2008315239,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2009902717,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2011224851,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2012026632,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2015704745,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2015991939,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2018799247,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2019892566,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2020252446,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2022619830,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2024656887,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2026420722,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2026891078,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2028028580,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2028805796,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2030054462,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2033630806,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2034823515,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2036377567,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2037268827,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2040217841,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2041575276,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2044926763,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2046176090,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2046751992,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2048265504,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2051569167,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2053213309,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2053506490,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2054171343,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2056309275,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2059107661,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2061180096,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2065657198,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2066619590,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2072240933,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2076247669,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2080571489,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2083466060,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2085508136,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2090173285,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2091088734,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2097850244,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2097856420,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2098264166,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2098768165,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2102543219,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2108089280,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2109263401,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2109299850,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2117837973,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2121891805,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2122024421,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2123413381,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2128344718,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2133270441,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2133306522,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2135829458,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2135844815,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2137189898,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2138515372,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2139209036,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2139287338,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2139301976,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2141458217,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2148339078,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2149501488,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2151467507,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2151509334,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2154383903,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2155667219,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2162304486,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2163780658,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2167255594,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2168331230,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2171820085,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2172940318,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2178420447,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2178791963,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2179593599,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2181005070,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2184738913,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2185340595,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2186343259,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2192457937,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2196440863,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2197996879,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2199989491,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2200084279,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2203943775,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2206871806,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2208431860,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2213304029,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2215612535,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2218598325,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2221449368,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2229950158,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2232112217,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2232794498,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2235256377,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2237038131,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2238966046,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2239199413,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2241283141,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2243946963,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2247118504,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2248929238,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2248974843,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2249525087,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2252214631,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2255550102,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2255930443,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2256339732,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2256886124,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2258674252,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2258837013,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2262987632,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2265301200,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2266719355,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2271029858,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2273432465,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2278286820,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2279142182,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2280289646,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2280737054,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2283923187,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2287327898,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2287443993,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2288221191,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2289821240,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2290349799,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2290615478,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2293787755,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2294509371,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2297295777,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2297898402,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2299500502,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2302468743,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2316015842,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2318756258,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2320212322,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2322375895,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2323872325,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2324297179,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2325650566,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2326232647,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2328543636,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2329896702,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2334206006,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2336262864,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2336355021,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2336516775,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2338324662,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2338627393,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2344333600,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2346043508,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2347300416,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2348053690,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2348702073,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2351425784,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2357870240,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2358991028,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2361362757,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2361404807,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2361533111,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2363875605,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2364535593,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2368501770,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2370517350,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2372647393,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2372845880,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2379426952,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2383459912,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2383836357,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2385589726,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2386338288,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2387323642,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2388577668,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2392247193,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2392326857,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2396349279,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2397271733,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2397650165,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2399492744,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2403128572,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2406108213,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2410407945,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2410494888,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2410802623,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2411161648,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2413888034,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2421664513,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2427774074,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2427880799,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2428792562,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2434132259,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2435837923,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2436764599,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2437170863,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2438880310,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2440553478,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2440904686,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2441592433,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2444340715,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2445296690,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2447825792,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2449094561,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2455845008,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2455924281,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2460381798,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2465173537,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2466046363,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2469878020,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2469926936,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2470505035,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2475699815,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2477309406,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2479953750,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2480600394,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2481482581,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2484590654,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2485173539,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2490271413,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2490574164,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2490850085,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2492114990,2,"['Axial T2', 'Sagittal T2/STIR']",True,False,True,False
+2492599308,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2493610993,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2494588880,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2496267917,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2496620625,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2498439772,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2501638175,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2504110412,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2507107985,4,"['Axial T2', 'Sagittal T1', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2508151528,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2509066997,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2509953825,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2510853598,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2512945281,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2513871828,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2515979951,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2518934182,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2528047920,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2530679352,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2530932856,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2531147217,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2532413137,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2533778466,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2536895766,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2538919007,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2540057310,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2540939272,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2541987714,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2543001868,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2547304850,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2548543893,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2550694704,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2552240617,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2553123033,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2556699336,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2557856398,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2558531992,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2560914880,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2563313484,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2565951228,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2566719718,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2568819355,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2569123363,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2570112902,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2570933394,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2572169004,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2577361156,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2581283971,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2581421047,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2584853409,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2586348643,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2586537623,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2587679358,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2589599188,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2590829526,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2593208275,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2597449301,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2597785056,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2603988517,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2604747522,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2605844245,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2607462358,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2607713777,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2608220207,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2608235425,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2615694902,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2616775351,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2620201468,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2620453928,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2621581337,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2621647501,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2622319181,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2623777621,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2624498059,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2625021354,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2626030939,5,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2626276973,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2627142799,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2629939203,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2637411510,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2638691430,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2649306672,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2650533993,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2651489801,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2651684339,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2653438530,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2657109031,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2661101390,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2661178959,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2661378157,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2662989538,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2668759897,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2669990440,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2671730146,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2676098721,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2681235806,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2683615288,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2689024656,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2690161683,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2691903631,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2692415380,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2693314432,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2695853930,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2696451534,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2697637622,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2701226232,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2704163363,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2705618799,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2713141511,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2718479386,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2718854859,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2719549572,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2720654121,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2720921630,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2727191293,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2728250599,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2728988942,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2730815103,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2732780676,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2732830741,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2734689910,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2735878159,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2739601944,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2741835855,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2742959081,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2744048264,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2745387667,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2746735779,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2751433125,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2752687885,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2753550138,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2754246172,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2755347468,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2758494648,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2758707424,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2761048584,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2763838004,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2767326159,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2767664103,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2768000694,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2768740197,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2773343225,4,"['Axial T2', 'Sagittal T1', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2775207739,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2775668188,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2780118855,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2780132468,2,"['Axial T2', 'Sagittal T2/STIR']",True,False,True,False
+2780366422,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2780669808,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2780918205,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2782244888,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2790742955,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2793936300,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2794192602,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2794265026,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2795583238,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2797118205,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2798212469,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2799503775,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2799878304,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2802098414,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2802539097,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2802584821,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2809323451,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2809375046,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2810339385,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2811061209,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2811192798,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2813339656,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2814100617,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2814554321,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2815518245,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2820783595,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2821637646,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2826913245,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2828988202,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2830065820,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2832824115,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2838898600,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2839003053,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2839317356,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2839406005,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2841808656,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2842534107,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2851207875,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2851578449,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2851955958,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2857344475,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2861497615,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2864325627,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2864587679,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2865067754,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2871746964,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2872050745,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2876107897,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2878059176,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2880587926,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2881985242,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2882075732,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2883475064,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2883762558,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2885881158,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2888359875,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2897377266,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2899242162,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2899386213,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2905025904,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2905685162,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2906351586,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2907745008,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2909404712,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2911725373,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2914883477,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2915096892,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2915817319,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2918363467,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2918963439,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2920127450,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2925530521,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2934097965,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2937573964,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2937655882,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2937953357,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2938320663,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2938658366,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2940906971,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2944629826,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2945946028,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2946997448,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2947917201,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2952002073,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2953643785,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2954954143,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2958761272,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2959123241,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2966328820,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2966999234,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2973085371,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2975955864,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2976382715,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2980524900,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2985245387,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2986270023,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2986835162,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2988180557,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2991382385,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2991800473,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2995376126,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2996465085,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2998240880,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+2999856330,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3004806533,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3008676218,2,"['Axial T2', 'Sagittal T1']",True,True,False,False
+3010856283,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3012426601,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3013275392,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3013617022,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3016102133,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3018238997,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3018856000,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3020029153,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3024532039,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3028796282,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3029953735,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3030051271,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3030943727,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3032490582,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3033395470,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3039159884,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3039901962,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3043181990,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3046761065,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3048304282,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3053259969,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3056496877,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3057988981,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3059640577,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3060042925,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3065863143,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3068107113,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3068678959,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3068697362,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3074144108,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3074721194,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3077690362,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3077832980,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3084269121,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3086193490,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3087715413,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3089624800,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3097937416,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3098945529,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3102387934,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3103144308,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3104643149,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3106471623,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3109648055,5,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3110593254,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3110826149,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3116585926,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3127048494,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3128795155,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3128832901,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3129009441,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3129894645,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3132121971,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3133422961,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3138242355,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3138807119,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3139265320,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3139274536,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3141331592,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3143299204,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3148156510,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3151371929,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3153648102,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3153975178,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3154638975,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3156269631,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3156579406,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3158185203,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3160528641,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3161302203,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3163393770,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3163541465,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3163594538,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3165802126,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3167888497,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3168755174,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3170320453,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3172250881,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3172703788,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3176621688,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3185333113,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3187325767,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3187370039,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3188843711,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3189076268,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3192842688,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3194007225,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3199667842,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3201135301,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3201694970,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3201770113,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3202723468,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3203589580,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3207344412,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3207960359,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3214034020,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3215006480,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3215835959,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3216660114,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3218815255,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3219515404,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3220085946,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3221995449,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3225351618,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3227154093,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3231592574,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3234424112,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3234968622,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3235801827,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3237383375,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3238196342,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3239069834,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3240785276,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3240929780,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3242507143,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3244012867,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3250354823,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3252162306,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3258126294,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3260381770,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3260594755,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3270195628,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3271808223,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3274262895,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3275218656,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3275795862,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3279376183,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3284652867,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3287273802,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3288201815,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3290740316,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3293419987,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3294654272,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3295980651,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3296226815,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3298985291,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3301026080,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3303545110,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3303624762,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3303838960,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3304253168,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3304686512,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3306525595,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3308442440,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3311528906,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3312030931,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3314098705,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3318343342,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3319644132,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3319937888,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3323113372,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3324678907,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3326102488,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3327162027,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3328458132,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3329250043,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3331954682,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3332550698,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3334310879,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3335451812,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3335780498,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3336194522,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3337564969,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3338309499,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3339741647,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3340993109,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3341858614,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3343942613,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3345734507,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3355993164,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3359356656,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3360871005,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3362072295,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3362964060,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3367650254,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3368217301,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3369277408,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3373245789,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3378072628,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3386487173,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3387993595,4,"['Axial T2', 'Sagittal T1', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3390414227,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3396002092,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3396716676,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3397114375,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3397219212,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3402554157,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3412978571,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3418118075,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3421079924,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3421594215,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3423802304,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3424322302,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3424519397,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3426183113,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3426816011,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3427409235,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3428426893,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3429409220,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3429410502,5,"['Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3438741348,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3442533162,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3447903093,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3448721674,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3449872775,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3451042269,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3453722652,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3456650246,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3457755755,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3461844320,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3462160059,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3463837032,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3464714863,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3466970792,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3469376405,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3472609688,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3473524025,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3477102602,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3477618714,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3478119785,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3479263503,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3480260143,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3480975258,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3480977444,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3485350011,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3485457199,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3486932462,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3487958667,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3488486405,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3488985263,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3489009024,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3489581041,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3489738948,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3493057494,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3495818564,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3496128487,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3496208349,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3501721118,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3502309214,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3503499724,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3507232306,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3507369254,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3509104796,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3515641631,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3521159632,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3521369408,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3522926594,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3525503074,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3528463452,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3529796126,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3532229145,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3532637184,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3532709160,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3534804406,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3537214277,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3542237003,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3542358517,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3543204922,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3544851736,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3548637673,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3549400362,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3549661026,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3549949167,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3550756125,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3552213443,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3554607315,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3559205221,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3559395900,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3560499468,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3562838732,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3563559233,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3563792362,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3572317244,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3573227658,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3576859689,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3581198714,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3581755700,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3582253639,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3583322939,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3583858507,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3587452388,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3587842489,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3588716120,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3595591792,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3600000620,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3605654232,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3612685875,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3616319996,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3617361428,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3617698707,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3624796266,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3625799781,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3627827753,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3635664607,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3637444890,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3638792725,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3640325492,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3646569986,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3647070644,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3647150026,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3650821463,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3651144029,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3652715152,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3659501484,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3664020911,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3664042467,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3668205319,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3674684193,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3674744025,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3675715940,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3677969999,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3681631381,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3684608097,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3685379620,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3686953707,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3687214038,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3687517821,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3688443239,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3691609865,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3693117342,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3694053417,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3694933394,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3697763310,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3701224868,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3702485976,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3703663905,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3707028884,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3707540731,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3708534844,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3711891194,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3713534743,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3718047621,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3719530586,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3721755136,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3724289388,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3726613976,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3728647487,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3731783147,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3731865435,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3732083978,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3732627030,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3733934909,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3736664503,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3740224888,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3740680860,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3742728457,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3744393607,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3745670967,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3748910433,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3749556667,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3753583176,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3755793029,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3759970625,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3760831283,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3762703235,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3764335465,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3768387090,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3771340895,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3772850329,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3777149998,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3777295871,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3781188430,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3798996852,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3801228235,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3804922515,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3806398445,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3808402167,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3817394595,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3819260179,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3819294762,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3819333775,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3824003946,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3824720894,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3828017267,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3829861425,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3832728523,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3832874334,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3835824946,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3836739612,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3836986623,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3837345060,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3839670742,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3844140983,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3847067228,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3847808992,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3848110185,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3850173026,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3850799893,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3852140407,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3853089836,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3856886497,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3857195576,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3859825215,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3860632686,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3864502208,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3865855500,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3867046855,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3868064745,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3870876550,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3870889542,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3871485386,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3872005714,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3873246148,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3874931042,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3876649184,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3877379146,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3878157863,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3880626718,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3881903999,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3882109306,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3882759508,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3883329784,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3884015124,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3885334932,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3887124538,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3889130987,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3889278475,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3890197820,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3892114403,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3895795003,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3899311713,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3899533504,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3902887884,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3906279426,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3912497560,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3915658415,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3916646233,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3919334786,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3919969802,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3922074884,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3924490793,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3930841971,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3931051195,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3934148010,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3936691827,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3941522676,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3942485002,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3944268737,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3945605592,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3946466534,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3949372966,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3949892272,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3951232352,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3951588890,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3952663938,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3955843496,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3956571539,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3959198150,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3966348292,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3966998094,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3967651358,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3967802493,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3968285352,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3968944006,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3971523744,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3973705542,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3976403280,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3985044980,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3985606537,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3985825195,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3996069892,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+3996909993,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4000809387,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4002507530,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4013386850,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4016229406,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4016995268,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4017932238,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4018516468,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4018667697,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4020499186,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4023793016,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4024872715,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4029974537,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4030506789,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4031357862,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4035562923,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4036371781,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4042528699,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4043496694,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4050147189,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4053497816,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4054900380,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4055006120,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4057365107,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4058604433,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4060447686,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4061375549,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4066314191,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4066376844,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4068675418,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4071042236,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4071373329,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4072191052,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4072455711,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4074422985,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4075603869,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4077504252,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4078163716,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4084395132,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4091646786,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4094479531,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4095029738,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4096820034,6,"['Axial T2', 'Axial T2', 'Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4098077002,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4099391626,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4101309917,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4105233324,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4106450023,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4111325041,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4112621380,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4114864639,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4115208111,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4117229032,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4122175071,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4122788296,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4123072754,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4123124185,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4123507850,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4126793119,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4127969449,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4128901579,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4135034507,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4136088296,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4137194670,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4139537637,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4140710202,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4140998343,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4142503910,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4143107648,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4143320573,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4145670277,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4146959702,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4148569144,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4155263827,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4161474298,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4161720216,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4163587601,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4164326469,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4165566893,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4167935162,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4167991881,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4169954134,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4171095315,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4172077685,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4173917544,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4175603528,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4177316684,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4177419629,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4179331034,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4183027129,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4189246764,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4191656587,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4193490688,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4196145006,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4200324709,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4201106871,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4205023610,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4205258367,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4215063678,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4219508579,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4220209378,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4222937692,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4223550303,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4224430596,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4224446605,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4224533120,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4227229807,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4227587668,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4231198665,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4231733118,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4232806580,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4233157654,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4238265702,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4244186396,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4244280214,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4246183162,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4249951560,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4251811878,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4255570773,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4259049254,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4262145542,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4264413460,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4266523380,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4269243363,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4271960965,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4276898774,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4278146423,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4279833491,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4279881930,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4279958262,4,"['Axial T2', 'Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4282019580,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4283570761,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4284048608,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4287160193,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True
+4290709089,3,"['Axial T2', 'Sagittal T1', 'Sagittal T2/STIR']",True,True,True,True

@@ -1,0 +1,2 @@
+accuracy,precision,recall,f1,roc_auc,num_validation_slices,positive_rate_targets,positive_rate_predictions
+0.6052713178294573,0.0,0.0,0.0,0.6863434123601149,3225,0.39472868217054263,0.0

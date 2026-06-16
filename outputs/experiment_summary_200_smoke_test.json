@@ -1,0 +1,43 @@
+{
+  "experiment_name": "tiny_lumbar_cnn_200_smoke_test",
+  "project_name": "lumbar_vibe",
+  "dataset": "RSNA 2024 Lumbar Spine Degenerative Classification",
+  "subset": {
+    "num_studies": 200,
+    "target": "any moderate/severe spinal canal stenosis",
+    "label_mapping": {
+      "Normal/Mild": 0,
+      "Moderate": 1,
+      "Severe": 1
+    }
+  },
+  "model": {
+    "architecture": "TinyLumbarCNN",
+    "weights_file": "tiny_lumbar_cnn_smoke_test.pth",
+    "weights_size_mb": 0.093,
+    "training_type": "1-epoch smoke test"
+  },
+  "validation_metrics": {
+    "accuracy": 0.6052713178294573,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "roc_auc": 0.6863434123601149,
+    "num_validation_slices": 3225.0,
+    "positive_rate_targets": 0.3947286821705426,
+    "positive_rate_predictions": 0.0
+  },
+  "outputs": {
+    "metrics_csv": "validation_metrics_200_smoke_test.csv",
+    "predictions_csv": "validation_predictions_200_smoke_test.csv",
+    "predictions_size_kb": 559.319
+  },
+  "limitations": [
+    "Smoke-test model only",
+    "Not clinically meaningful",
+    "Study-level labels assigned to individual slices",
+    "Tiny CNN architecture",
+    "Short training duration"
+  ],
+  "conclusion": "End-to-end training and inference pipeline verified. Ready for improved baseline experiments."
+}

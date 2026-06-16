@@ -1,0 +1,16 @@
+filename,exists,size_kb
+study_metadata_summary.csv,False,
+selected_studies_200.csv,True,6.07
+selected_series_200.csv,True,21.31
+selected_image_index_200.csv,True,2151.62
+selected_labels_200.csv,True,57.13
+selected_label_distribution_200.csv,False,
+project_manifest_200.json,False,
+training_index_200_spinal_canal_binary.csv,True,2209.71
+training_index_200_spinal_canal_binary_split.csv,True,2290.48
+tiny_lumbar_cnn_smoke_test.pth,True,95.4
+inference_smoke_test_results.csv,True,9.6
+validation_metrics_200_smoke_test.csv,True,0.18
+validation_predictions_200_smoke_test.csv,True,559.32
+experiment_summary_200_smoke_test.json,True,1.28
+experiment_summary_200_smoke_test.csv,True,0.39

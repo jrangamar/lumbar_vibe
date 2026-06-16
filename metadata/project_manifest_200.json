@@ -1,0 +1,30 @@
+{
+  "project_name": "lumbar_vibe",
+  "dataset": "RSNA 2024 Lumbar Spine Degenerative Classification",
+  "dataset_root": "/kaggle/input/rsna-2024-lumbar-spine-degenerative-classification",
+  "subset_name": "selected_200_studies",
+  "subset_size_studies": 200,
+  "num_selected_series": 642,
+  "num_selected_dicom_images": 14858,
+  "num_label_rows": 200,
+  "core_sequences": [
+    "Axial T2",
+    "Sagittal T1",
+    "Sagittal T2/STIR"
+  ],
+  "selection_method": {
+    "eligible_rule": "study must contain Axial T2, Sagittal T1, and Sagittal T2/STIR",
+    "sampling_method": "random sample",
+    "random_state": 42
+  },
+  "created_files": [
+    "study_metadata_summary.csv",
+    "selected_studies_200.csv",
+    "selected_series_200.csv",
+    "selected_image_index_200.csv",
+    "selected_labels_200.csv",
+    "selected_label_distribution_200.csv"
+  ],
+  "medical_use_note": "This project is for educational and research workflow development only. It is not a diagnostic medical device and should not be used for treatment decisions.",
+  "privacy_note": "Personal MRI DICOMs should be de-identified before being uploaded, published, or included in any public repository."
+}

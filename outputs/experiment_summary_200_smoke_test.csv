@@ -1,0 +1,2 @@
+experiment_name,num_studies,model_architecture,weights_file,accuracy,precision,recall,f1,roc_auc,positive_rate_targets,positive_rate_predictions,conclusion
+tiny_lumbar_cnn_200_smoke_test,200,TinyLumbarCNN,tiny_lumbar_cnn_smoke_test.pth,0.6052713178294573,0.0,0.0,0.0,0.6863434123601149,0.3947286821705426,0.0,End-to-end training and inference pipeline verified. Ready for improved baseline experiments.
